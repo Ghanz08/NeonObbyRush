@@ -10,3 +10,11 @@ File sumber (FBX) tidak ikut di repo; hanya hasil impor `.uasset`.
 | `Kenney/PlatformerKit` | Platformer Kit 4.1, Kenney | https://kenney.nl/assets/platformer-kit | CC0 1.0 | Spike block, spring, conveyor, platform bergerak, pohon, batu |
 
 Tanggal unduh: 27 November 2026. Diunduh dari halaman resmi pembuatnya.
+
+## Audio (CC0 1.0)
+
+| Folder | Sumber | URL | Dipakai untuk |
+|---|---|---|---|
+| `NeonObby/Audio/SFX`, `NeonObby/Audio/Jingles` | Interface Sounds, Sci-Fi Sounds, Impact Sounds, Music Jingles, Kenney | https://kenney.nl/assets/interface-sounds, https://kenney.nl/assets/sci-fi-sounds, https://kenney.nl/assets/impact-sounds, https://kenney.nl/assets/music-jingles | SFX lompat, mendarat, koin, heart, checkpoint, hit, jump pad, palu, platform runtuh, respawn, klik UI, serta jingle Stage Complete, Game Over, Victory |
+
+Tanggal unduh: 27 November 2026. Diunduh dari halaman resmi pembuatnya.
