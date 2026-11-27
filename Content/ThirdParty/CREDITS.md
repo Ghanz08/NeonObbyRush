@@ -18,3 +18,11 @@ Tanggal unduh: 27 November 2026. Diunduh dari halaman resmi pembuatnya.
 | `NeonObby/Audio/SFX`, `NeonObby/Audio/Jingles` | Interface Sounds, Sci-Fi Sounds, Impact Sounds, Music Jingles, Kenney | https://kenney.nl/assets/interface-sounds, https://kenney.nl/assets/sci-fi-sounds, https://kenney.nl/assets/impact-sounds, https://kenney.nl/assets/music-jingles | SFX lompat, mendarat, koin, heart, checkpoint, hit, jump pad, palu, platform runtuh, respawn, klik UI, serta jingle Stage Complete, Game Over, Victory |
 
 Tanggal unduh: 27 November 2026. Diunduh dari halaman resmi pembuatnya.
+
+## Musik (CC0 1.0)
+
+| File | Sumber | URL | Dipakai untuk |
+|---|---|---|---|
+| `NeonObby/Audio/Music/MUS_SpaceCity` | "Space City" oleh MintoDog (space_city_bpm115_0.ogg), OpenGameArt | https://opengameart.org/node/169155 | Musik latar menu dan semua stage (loop) |
+
+Lisensi: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/. Tanggal unduh: 27 November 2026.
