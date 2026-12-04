@@ -7,6 +7,10 @@ Game platformer obby 3D bertema cyber synthwave neon. Pemain mengendalikan **Rus
 - **Mata kuliah:** UTS Praktikum Pengembangan Game, D-IV TRPL, Sekolah Vokasi UGM
 - **Tim (Kelompok 5, PL5B1):** Azril Fahmiardi, Ghani Zulhusni Bahri, Alvista Maula Zahra
 
+![Menu utama](Screenshots/menu.png)
+
+**Isi:** [Fitur](#fitur) · [Kontrol](#kontrol) · [Stage](#stage) · [Cara menjalankan](#cara-menjalankan) · [Struktur proyek](#struktur-proyek) · [Aset dan kredit](#aset-dan-kredit) · [Penggunaan AI](#penggunaan-ai) · [Status dan batasan](#status-dan-batasan)
+
 ## Fitur
 
 - **Gerakan responsif ala obby:** jalan, sprint, lompat, lompat ganda, coyote time, jump buffer, kontrol udara penuh, gravitasi jatuh lebih berat agar lompatan tidak terasa melayang.
@@ -38,6 +42,20 @@ Game platformer obby 3D bertema cyber synthwave neon. Pemain mengendalikan **Rus
 | 3 | Gear Factory | Conveyor, palu, dan platform berputar |
 | 4 | Storm Sky | Platform runtuh dan mengorbit di langit badai |
 | 5 | Glitch Tower | Gabungan semua rintangan, naik hingga Portal Finish |
+
+| Stage 1: Neon Garden | Stage 2: Crystal Bridge |
+|---|---|
+| ![Stage 1](Screenshots/stage1.png) | ![Stage 2](Screenshots/stage2.png) |
+
+| Stage 3: Gear Factory | Stage 4: Storm Sky |
+|---|---|
+| ![Stage 3](Screenshots/stage3.png) | ![Stage 4](Screenshots/stage4.png) |
+
+| Stage 5: Glitch Tower | Game Over |
+|---|---|
+| ![Stage 5](Screenshots/stage5.png) | ![Game Over](Screenshots/gameover.png) |
+
+Screenshot diambil dari Play-In-Editor di titik awal tiap stage.
 
 ## Cara menjalankan
 
