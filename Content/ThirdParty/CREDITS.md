@@ -26,3 +26,13 @@ Tanggal unduh: 27 November 2026. Diunduh dari halaman resmi pembuatnya.
 | `NeonObby/Audio/Music/MUS_SpaceCity` | "Space City" oleh MintoDog (space_city_bpm115_0.ogg), OpenGameArt | https://opengameart.org/node/169155 | Musik latar menu dan semua stage (loop) |
 
 Lisensi: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/. Tanggal unduh: 27 November 2026.
+
+## Font (SIL Open Font License 1.1)
+
+| Folder | Font | Sumber | Dipakai untuk |
+|---|---|---|---|
+| `NeonObby/UI/Fonts` | Audiowide, Brian J. Bonislawsky (Astigmatic) | https://github.com/google/fonts/tree/main/ofl/audiowide | Judul dan angka UI |
+| `NeonObby/UI/Fonts` | Rajdhani Bold, Indian Type Foundry | https://github.com/google/fonts/tree/main/ofl/rajdhani | Teks UI dan HUD |
+| `NeonObby/UI/Fonts` | Orbitron, The Orbitron Project Authors | https://github.com/google/fonts/tree/main/ofl/orbitron | Cadangan judul |
+
+Teks lisensi lengkap ada di `Content/ThirdParty/Fonts/OFL-*.txt`. Tanggal unduh: 4 Desember 2026.
